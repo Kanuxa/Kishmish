@@ -1,0 +1,174 @@
+@import "tailwindcss";
+
+button {
+  cursor: pointer;
+}
+
+:root {
+  --white: #ffffff;
+  --black: #000000;
+
+  /* BLUE SCALE (brand blue placed at 800) */
+  --blue-50: #f5f8ff;
+  --blue-100: #e0e7ff;
+  --blue-200: #c7d2fe;
+  --blue-300: #a5b4fc;
+  --blue-400: #7d91f5;
+  --blue-500: #4f67e0;
+  --blue-600: #2f4bb8;
+  --blue-700: #1e3577;
+  --blue-800: #0f1e44; /* PRIMARY BLUE */
+  --blue-900: #0a142d;
+
+  /* GREEN SCALE (brand green placed at 500) */
+  --green-50: #ecfdf5;
+  --green-100: #d1fae5;
+  --green-200: #a7f3d0;
+  --green-300: #6ee7b7;
+  --green-400: #34d399;
+  --green-500: #00bf63; /* PRIMARY GREEN */
+  --green-600: #059669;
+  --green-700: #047857;
+  --green-800: #065f46;
+  --green-900: #064e3b;
+
+  /* RED SCALE */
+  --red-50: #fef2f2;
+  --red-100: #fee2e2;
+  --red-200: #fecaca;
+  --red-300: #fca5a5;
+  --red-400: #f87171;
+  --red-500: #ef4444;
+  --red-600: #dc2626;
+  --red-700: #b91c1c;
+  --red-800: #991b1b;
+  --red-900: #7f1d1d;
+
+  /* GRAY SCALE (light mode) */
+  --gray-50: #f9fafb;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-300: #d1d5db;
+  --gray-400: #9ca3af;
+  --gray-500: #6b7280;
+  --gray-600: #4b5563;
+  --gray-700: #374151;
+  --gray-800: #1f2937;
+  --gray-900: #111827;
+}
+
+.dark {
+  --white: #000000;
+  --black: #ffffff;
+
+  /* BLUE SCALE (inverted for dark mode) */
+  --blue-50: #0a142d;
+  --blue-100: #0f1e44; /* PRIMARY BLUE */
+  --blue-200: #1e3577;
+  --blue-300: #2f4bb8;
+  --blue-400: #4f67e0;
+  --blue-500: #7d91f5;
+  --blue-600: #a5b4fc;
+  --blue-700: #c7d2fe;
+  --blue-800: #e0e7ff;
+  --blue-900: #f5f8ff;
+
+  /* GREEN SCALE (inverted for dark mode) */
+  --green-50: #064e3b;
+  --green-100: #065f46;
+  --green-200: #047857;
+  --green-300: #059669;
+  --green-400: #00bf63; /* PRIMARY GREEN */
+  --green-500: #34d399;
+  --green-600: #6ee7b7;
+  --green-700: #a7f3d0;
+  --green-800: #d1fae5;
+  --green-900: #ecfdf5;
+
+  /* RED SCALE (inverted for dark mode) */
+  --red-50: #7f1d1d;
+  --red-100: #991b1b;
+  --red-200: #b91c1c;
+  --red-300: #dc2626;
+  --red-400: #ef4444;
+  --red-500: #f87171;
+  --red-600: #fca5a5;
+  --red-700: #fecaca;
+  --red-800: #fee2e2;
+  --red-900: #fef2f2;
+
+  /* GRAY SCALE (dark mode) */
+  --gray-50: #111827;
+  --gray-100: #1f2937;
+  --gray-200: #374151;
+  --gray-300: #4b5563;
+  --gray-400: #6b7280;
+  --gray-500: #9ca3af;
+  --gray-600: #d1d5db;
+  --gray-700: #e5e7eb;
+  --gray-800: #f3f4f6;
+  --gray-900: #f9fafb;
+}
+
+@theme {
+  --color-white: var(--white);
+  --color-black: var(--black);
+
+  /* BLUE SCALE */
+  --color-blue-50: var(--blue-50);
+  --color-blue-100: var(--blue-100);
+  --color-blue-200: var(--blue-200);
+  --color-blue-300: var(--blue-300);
+  --color-blue-400: var(--blue-400);
+  --color-blue-500: var(--blue-500);
+  --color-blue-600: var(--blue-600);
+  --color-blue-700: var(--blue-700);
+  --color-blue-800: var(--blue-800); /* PRIMARY BLUE */
+  --color-blue-900: var(--blue-900);
+
+  /* GREEN SCALE */
+  --color-green-50: var(--green-50);
+  --color-green-100: var(--green-100);
+  --color-green-200: var(--green-200);
+  --color-green-300: var(--green-300);
+  --color-green-400: var(--green-400);
+  --color-green-500: var(--green-500); /* PRIMARY GREEN */
+  --color-green-600: var(--green-600);
+  --color-green-700: var(--green-700);
+  --color-green-800: var(--green-800);
+  --color-green-900: var(--green-900);
+
+  /* RED SCALE */
+  --color-red-50: var(--red-50);
+  --color-red-100: var(--red-100);
+  --color-red-200: var(--red-200);
+  --color-red-300: var(--red-300);
+  --color-red-400: var(--red-400);
+  --color-red-500: var(--red-500);
+  --color-red-600: var(--red-600);
+  --color-red-700: var(--red-700);
+  --color-red-800: var(--red-800);
+  --color-red-900: var(--red-900);
+
+  /* GRAY SCALE */
+  --color-gray-50: var(--gray-50);
+  --color-gray-100: var(--gray-100);
+  --color-gray-200: var(--gray-200);
+  --color-gray-300: var(--gray-300);
+  --color-gray-400: var(--gray-400);
+  --color-gray-500: var(--gray-500);
+  --color-gray-600: var(--gray-600);
+  --color-gray-700: var(--gray-700);
+  --color-gray-800: var(--gray-800);
+  --color-gray-900: var(--gray-900);
+}
+
+/* add this to your global.css */
+.dot {
+  animation: bounce 1.2s infinite ease-in-out both;
+}
+
+@keyframes bounce {
+  0%, 80%, 100% { transform: scale(0); }
+  40% { transform: scale(1); }
+}
